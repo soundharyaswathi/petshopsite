@@ -55,7 +55,7 @@ export function CartDrawer({ isOpen, items, onClose, onUpdateQty, onClearCart })
                 <div>
                   <strong style={{ display: 'block' }}>{item.name}</strong>
                   <span style={{ fontSize: '0.85rem', color: 'var(--muted)' }}>
-                    ${item.price} &middot; {item.subtitle}
+                    ₹{item.price} &middot; {item.subtitle}
                   </span>
                 </div>
                 <div className="qty-controls">
@@ -88,7 +88,7 @@ export function CartDrawer({ isOpen, items, onClose, onUpdateQty, onClearCart })
           <div className="drawer-footer">
             <div className="total-row">
               <span>Subtotal</span>
-              <span>${subtotal.toFixed(2)}</span>
+              <span>₹{subtotal.toFixed(2)}</span>
             </div>
             <button
               type="button"

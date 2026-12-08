@@ -177,7 +177,7 @@ export default function App() {
                     <div className="card-body">
                       <div className="card-top">
                         <h3 className="card-title">{pet.name}</h3>
-                        <span className="price">${pet.price}</span>
+                        <span className="price">₹{pet.price}</span>
                       </div>
                       <p className="card-meta">
                         {pet.breed} &middot; {pet.age} &middot; {pet.gender}
@@ -242,7 +242,7 @@ export default function App() {
                   <div className="card-body">
                     <div className="card-top">
                       <h3 className="card-title">{product.name}</h3>
-                      <span className="price">${product.price}</span>
+                      <span className="price">₹{product.price}</span>
                     </div>
                     <p className="card-meta">
                       For {product.petType} &middot; {product.unit} &middot; &#9733;{' '}
@@ -280,7 +280,7 @@ export default function App() {
                 <article key={service.id} className="service-card">
                   <div className="card-top">
                     <h3 className="card-title">{service.title}</h3>
-                    <span className="price">${service.price}</span>
+                    <span className="price">₹{service.price}</span>
                   </div>
                   <span style={{ fontSize: '0.85rem', color: 'var(--muted)' }}>
                     Duration: {service.duration}
